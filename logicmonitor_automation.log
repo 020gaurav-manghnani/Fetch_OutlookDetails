@@ -1,0 +1,133 @@
+2025-09-11 19:41:14,455 - INFO - Starting LogicMonitor alert processing...
+2025-09-11 19:41:14,458 - ERROR - Error loading site admin data: [Errno 2] No such file or directory: 'site_admins.xlsx'
+2025-09-11 19:41:14,463 - ERROR - No site admin data available. Exiting.
+2025-09-11 19:46:52,179 - INFO - Starting LogicMonitor alert processing...
+2025-09-11 19:46:52,881 - INFO - Loaded 3 site admin records
+2025-09-11 19:49:03,191 - INFO - Starting LogicMonitor alert processing...
+2025-09-11 19:49:04,129 - INFO - Loaded 3 site admin records
+2025-09-11 19:49:04,551 - INFO - Found 0 LogicMonitor alert emails
+2025-09-11 19:49:04,563 - INFO - Processing completed. 0 alerts processed and emails sent.
+2025-09-11 20:08:57,460 - INFO - Starting LogicMonitor alert processing...
+2025-09-11 20:08:57,760 - INFO - Loaded 3 site admin records
+2025-09-11 20:09:04,142 - INFO - Found 0 LogicMonitor alert emails
+2025-09-11 20:09:04,147 - INFO - Processing completed. 0 alerts processed and emails sent.
+2025-09-11 20:10:59,995 - INFO - Starting LogicMonitor alert processing...
+2025-09-11 20:11:00,233 - INFO - Loaded 3 site admin records
+2025-09-11 20:11:43,097 - ERROR - Compass folder not found in Outlook root folders!
+2025-09-11 20:11:43,100 - INFO - Processing completed. 0 alerts processed and emails sent.
+2025-09-11 20:27:12,660 - INFO - Starting LogicMonitor alert processing...
+2025-09-11 20:27:12,924 - INFO - Loaded 3 site admin records
+2025-09-11 20:27:14,260 - INFO - Listing all root folders in Outlook:
+2025-09-11 20:27:14,512 - INFO - Root folder #1: gaurav.manghnani@kochcc.com
+2025-09-11 20:27:14,548 - INFO - Root folder #2: GSOC-FacilitySecurity
+2025-09-11 20:27:14,568 - ERROR - Compass folder not found in Outlook root folders!
+2025-09-11 20:27:14,570 - INFO - Processing completed. 0 alerts processed and emails sent.
+2025-09-11 20:29:27,816 - INFO - Starting LogicMonitor alert processing...
+2025-09-11 20:29:28,113 - INFO - Loaded 3 site admin records
+2025-09-11 20:29:29,450 - INFO - Listing all root folders in Outlook:
+2025-09-11 20:29:29,753 - INFO - Root folder #1: GSOC-FacilitySecurity
+2025-09-11 20:29:29,769 - INFO - Root folder #2: gaurav.manghnani@kochcc.com
+2025-09-11 20:29:29,769 - INFO - Listing subfolders inside 'gaurav.manghnani@kochcc.com':
+2025-09-11 20:29:29,790 - INFO -  Subfolder #1: Deleted Items
+2025-09-11 20:29:29,803 - INFO -  Subfolder #2: Inbox
+2025-09-11 20:29:29,816 - INFO -  Subfolder #3: Outbox
+2025-09-11 20:29:29,831 - INFO -  Subfolder #4: Sent Items
+2025-09-11 20:29:29,840 - INFO -  Subfolder #5: Files
+2025-09-11 20:29:29,856 - INFO -  Subfolder #6: Tasks
+2025-09-11 20:29:29,874 - INFO -  Subfolder #7: Junk Email
+2025-09-11 20:29:29,888 - INFO -  Subfolder #8: Drafts
+2025-09-11 20:29:29,904 - INFO -  Subfolder #9: Conversation History
+2025-09-11 20:29:29,919 - INFO -  Subfolder #10: Calendar
+2025-09-11 20:29:29,934 - INFO -  Subfolder #11: Compass
+2025-09-11 20:29:29,966 - INFO - Found 0 LogicMonitor alert emails
+2025-09-11 20:29:29,969 - INFO - Processing completed. 0 alerts processed and emails sent.
+2025-09-11 20:34:23,211 - INFO - Starting LogicMonitor alert processing...
+2025-09-11 20:34:23,498 - INFO - Loaded 3 site admin records
+2025-09-11 20:34:25,539 - INFO - No unread emails found in Compass folder.
+2025-09-11 20:34:25,543 - INFO - Processing completed. 0 alerts processed and emails sent.
+2025-09-11 20:36:11,433 - INFO - Starting LogicMonitor alert processing...
+2025-09-11 20:36:11,642 - INFO - Loaded 3 site admin records
+2025-09-11 20:36:13,058 - INFO - No emails found in Compass folder.
+2025-09-11 20:36:13,062 - INFO - Processing completed. 0 alerts processed and emails sent.
+2025-09-11 20:36:46,452 - INFO - Starting LogicMonitor alert processing...
+2025-09-11 20:36:46,656 - INFO - Loaded 3 site admin records
+2025-09-11 20:36:47,965 - INFO - No unread emails found in Compass folder.
+2025-09-11 20:36:47,968 - INFO - Processing completed. 0 alerts processed and emails sent.
+2025-09-11 20:55:43,722 - INFO - Starting LogicMonitor alert processing...
+2025-09-11 20:55:44,007 - INFO - Loaded 3 site admin records
+2025-09-11 20:55:45,901 - INFO - No unread emails found in Compass folder.
+2025-09-11 20:55:45,904 - INFO - Processing completed. 0 alerts processed and emails sent.
+2025-09-12 18:39:05,458 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 18:39:09,515 - INFO - Total emails to process: 0
+2025-09-12 18:39:09,516 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 18:39:09,522 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 18:39:50,141 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 18:39:51,641 - INFO - Total emails to process: 0
+2025-09-12 18:39:51,641 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 18:39:51,645 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 18:40:08,164 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 18:40:09,745 - INFO - Total emails to process: 0
+2025-09-12 18:40:09,748 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 18:40:09,757 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 18:41:56,230 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 18:41:58,528 - INFO - Total emails to process: 0
+2025-09-12 18:41:58,531 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 18:41:58,537 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 18:42:37,566 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 18:42:40,144 - INFO - Total emails to process: 0
+2025-09-12 18:42:40,146 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 18:42:40,154 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 18:44:56,594 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 18:45:01,114 - INFO - Total emails to process: 0
+2025-09-12 18:45:01,115 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 18:45:01,124 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 18:45:41,804 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 18:45:46,018 - INFO - Total emails to process: 0
+2025-09-12 18:45:46,019 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 18:45:46,023 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 18:48:45,315 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 18:48:47,548 - INFO - Total emails to process: 0
+2025-09-12 18:48:47,550 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 18:48:47,555 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 18:59:48,254 - ERROR - Error reading Excel file: [Errno 13] Permission denied: 'table-data (1).xlsx'
+2025-09-12 19:00:33,014 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 19:00:38,898 - INFO - Total emails to process: 0
+2025-09-12 19:00:38,899 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 19:00:38,904 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 19:12:21,543 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 19:12:24,127 - INFO - Total emails to process: 0
+2025-09-12 19:12:24,128 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 19:12:24,133 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 19:15:08,986 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 19:15:11,248 - INFO - Total emails to process: 0
+2025-09-12 19:15:11,248 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 19:15:11,253 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 19:16:43,584 - ERROR - Excel file not found: table-data.xlsx
+2025-09-12 19:16:49,601 - ERROR - Excel file not found: table-data.xlsx
+2025-09-12 19:16:57,436 - ERROR - Fatal error in main: 'LogicMonitorAlertAutomation' object has no attribute 'diagnose_compass_folder_issue'
+2025-09-12 19:16:57,439 - ERROR - Full traceback: Traceback (most recent call last):
+  File "C:\Users\gauram2\OneDrive - kochind.com\Desktop\Host status\index.py", line 671, in main
+    automation.diagnose_compass_folder_issue()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LogicMonitorAlertAutomation' object has no attribute 'diagnose_compass_folder_issue'
+
+2025-09-12 19:17:33,979 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 19:17:35,610 - INFO - Total emails to process: 0
+2025-09-12 19:17:35,611 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 19:17:35,614 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 19:18:15,960 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 19:18:17,614 - INFO - Total emails to process: 0
+2025-09-12 19:18:17,615 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 19:18:17,617 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 19:20:38,744 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 19:20:40,245 - INFO - Total emails to process: 0
+2025-09-12 19:20:40,246 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 19:20:40,250 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 19:22:24,686 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 19:22:26,715 - INFO - Total emails to process: 0
+2025-09-12 19:22:26,716 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 19:22:26,720 - INFO - No relevant LogicMonitor emails found.
+2025-09-12 19:23:16,481 - INFO - Starting LogicMonitor alert fetching test...
+2025-09-12 19:23:19,603 - INFO - Total emails to process: 0
+2025-09-12 19:23:19,604 - INFO - Total LogicMonitor alert emails found: 0
+2025-09-12 19:23:19,608 - INFO - No relevant LogicMonitor emails found.
